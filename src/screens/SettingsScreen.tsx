@@ -183,7 +183,7 @@ export default function SettingsScreen({ navigation }: any) {
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: '#000' },
+  root: { flex: 1, backgroundColor: '#033719ff' },
   wrap: { flex: 1, alignItems: 'center' },
 
   backBtn: {

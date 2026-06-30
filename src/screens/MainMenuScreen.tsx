@@ -206,7 +206,7 @@ export default function MainMenuScreen({ navigation }: Props) {
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: '#000' },
+  root: { flex: 1, backgroundColor: '#033719ff' },
   scroll: { flexGrow: 1 },
   topRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   actionRow: { flexDirection: 'row', alignItems: 'center' },

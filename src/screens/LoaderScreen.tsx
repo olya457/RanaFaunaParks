@@ -98,7 +98,7 @@ export default function LoaderScreen({ navigation }: Props) {
 const styles = StyleSheet.create({
   root: {
     flex: 1,
-    backgroundColor: '#000',
+    backgroundColor: '#033719ff',
     alignItems: 'center',
     justifyContent: 'center',
     paddingHorizontal: 16, 

@@ -40,7 +40,7 @@ const STEPS: Step[] = [
   {
     id: 1,
     topType: 'logo',
-    welcome: 'Welcome to',
+    welcome: '',
     body:
       'Hi!\nTogether we’ll explore the most fascinating animal parks across Canada — one story, one park at a time.\nEvery journey starts with curiosity. Ready?',
     button: 'Start Exploring',
@@ -235,7 +235,7 @@ export default function OnboardingScreen({ navigation }: Props) {
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: '#000' },
+  root: { flex: 1, backgroundColor: '#033719ff' },
   bg: { flex: 1 },
   overlay: { ...StyleSheet.absoluteFillObject, backgroundColor: 'rgba(0,0,0,0.55)' },
 

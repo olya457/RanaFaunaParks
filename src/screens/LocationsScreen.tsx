@@ -209,7 +209,7 @@ export default function LocationsScreen({ navigation }: Props) {
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: '#000' },
+  root: { flex: 1, backgroundColor: '#033719ff' },
   wrap: { flex: 1, alignItems: 'center' },
   backRow: { width: '100%', alignItems: 'flex-start' },
   backBtn: { backgroundColor: YELLOW, borderColor: ORANGE, alignItems: 'center', justifyContent: 'center' },

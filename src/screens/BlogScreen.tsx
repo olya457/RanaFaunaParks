@@ -178,7 +178,7 @@ export default function BlogScreen({ navigation }: Props) {
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: '#000' },
+  root: { flex: 1, backgroundColor: '#033719ff' },
   wrap: { flex: 1, alignItems: 'center' },
   topRow: { width: '100%', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 15 },
   backBtn: { backgroundColor: YELLOW, borderColor: ORANGE, alignItems: 'center', justifyContent: 'center' },

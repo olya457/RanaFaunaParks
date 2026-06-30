@@ -1,4 +1,4 @@
-package com.rana.fauna.parks
+package com.parkstoryexplorer
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

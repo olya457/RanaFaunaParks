@@ -323,7 +323,7 @@ export default function LocationDetailScreen({ navigation, route }: Props) {
 }
 
 const styles = StyleSheet.create({
-  root: { flex: 1, backgroundColor: '#000' },
+  root: { flex: 1, backgroundColor: '#033719ff' },
 
   backBtn: {
     backgroundColor: YELLOW,

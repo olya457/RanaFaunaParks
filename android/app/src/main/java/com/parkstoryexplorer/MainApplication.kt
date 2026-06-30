@@ -1,4 +1,4 @@
-package com.rana.fauna.parks
+package com.parkstoryexplorer
 
 import android.app.Application
 import com.facebook.react.PackageList
